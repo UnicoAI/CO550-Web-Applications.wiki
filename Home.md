@@ -1,8 +1,5 @@
 Welcome to the CO550-Web-Applications wiki!
 The Repository Contain:
-## 1. Basic Web App with Database and seed data for product.
-## 2. Currency Converter Web App
-## 3. Contoso University Razor Pages Students CRM 
 
 
 ## 1. Basic Web App with Database and seed data for product.
